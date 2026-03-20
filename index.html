@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Drinks | Distribuidora Premium</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Royal Drinks</a>
+
+      <nav class="nav" id="nav">
+        <a href="#home">Início</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#rodape">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">🌙</button>
+        <button class="cart-button" id="openCart">
+          Carrinho <span id="cartCount">0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content reveal">
+        <p class="hero-mini">Distribuidora premium • bebidas geladas • entrega rápida</p>
+        <h1>Bebidas premium para festas, encontros e noites inesquecíveis.</h1>
+        <p class="hero-description">
+          Um catálogo sofisticado, navegação elegante e pedido rápido no WhatsApp.
+          Tudo com visual profissional para valorizar sua distribuidora.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#catalogo" class="btn btn-primary">Comprar agora</a>
+          <a href="#beneficios" class="btn btn-secondary">Ver diferenciais</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" id="beneficios">
+      <div class="container">
+        <div class="section-title center reveal">
+          <span>Experiência premium</span>
+          <h2>Seu site com aparência forte, elegante e focada em vender</h2>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card glass reveal">
+            <div class="benefit-icon">🚚</div>
+            <h3>Entrega rápida</h3>
+            <p>Processo simples, pedido rápido e experiência otimizada para conversão.</p>
+          </article>
+
+          <article class="benefit-card glass reveal">
+            <div class="benefit-icon">❄️</div>
+            <h3>Bebidas geladas</h3>
+            <p>Apresente seus produtos com mais valor e confiança para o cliente final.</p>
+          </article>
+
+          <article class="benefit-card glass reveal">
+            <div class="benefit-icon">🥃</div>
+            <h3>Visual premium</h3>
+            <p>Layout moderno, elegante e pensado para distribuidora vender de verdade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="container">
+        <div class="section-title reveal">
+          <span>Catálogo</span>
+          <h2>Nossas bebidas</h2>
+        </div>
+
+        <div class="catalog-top glass reveal">
+          <div class="tabs" id="categoryTabs">
+            <button class="tab-btn active" data-category="all">Todas</button>
+            <button class="tab-btn" data-category="cerveja">Cervejas</button>
+            <button class="tab-btn" data-category="refrigerante">Refrigerantes</button>
+            <button class="tab-btn" data-category="energetico">Energéticos</button>
+            <button class="tab-btn" data-category="destilado">Destilados</button>
+          </div>
+
+          <div class="catalog-search">
+            <input type="text" id="searchInput" placeholder="Buscar bebida..." />
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Seu carrinho</h3>
+      <button id="closeCart">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p>Seu carrinho está vazio.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">R$ 0,00</strong>
+      </div>
+
+      <div class="cart-total-row total-highlight">
+        <span>Total</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+
+      <button class="btn btn-primary checkout-btn" id="checkoutBtn">Finalizar no WhatsApp</button>
+    </div>
+  </aside>
+
+  <footer class="footer" id="rodape">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>Royal Drinks</h3>
+        <p>
+          Distribuidora com presença premium, catálogo sofisticado e atendimento rápido
+          para vender mais todos os dias.
+        </p>
+      </div>
+
+      <div>
+        <h4>Navegação</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contato</h4>
+        <ul class="footer-info">
+          <li>WhatsApp: (85) 99999-9999</li>
+          <li>Rua das Bebidas, 123</li>
+          <li>Todos os dias • 18h às 02h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Royal Drinks. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/5585999999999"
+    class="whatsapp-float"
+    target="_blank"
+    aria-label="Falar no WhatsApp"
+  >
+    <span>💬</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
